@@ -6,8 +6,8 @@ function showTime() {
 
 // 🟡 GOLD
 function getGold() {
-  const gold24 = 6200 + Math.floor(Math.random() * 200);
-  const gold22 = 5700 + Math.floor(Math.random() * 200);
+  const gold24 = 16000 + Math.floor(Math.random() * 200);
+  const gold22 = 15750 + Math.floor(Math.random() * 200);
 
   document.getElementById("output").innerHTML =
     `<h2>Gold Price</h2>
